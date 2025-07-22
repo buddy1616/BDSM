@@ -122,7 +122,7 @@ namespace BDSM
             }
 
             result.Success = false;
-            result.Message = "Invalid arguements for MOVE instruction.";
+            result.Message = "Invalid arguments for MOVE instruction.";
             return;
         }
     }

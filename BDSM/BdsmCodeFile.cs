@@ -179,7 +179,10 @@ namespace BDSM
                         v.Value[i] = bytes[i];
                     }
                 }
-                catch { }
+                catch (Exception e)
+                {
+                    Warn(line, e.Message);
+                }
             }
             else if (value.Substring(0, 1) == "\""
                     || value.Substring(0, 1) == "'")
@@ -226,7 +229,10 @@ namespace BDSM
                         v.Value[i] = bytes[i];
                     }
                 }
-                catch { }
+                catch (Exception e)
+                {
+                    Warn(line, e.Message);
+                }
             }
 
             for (int i = 0; i < size; i++)
@@ -241,8 +247,8 @@ namespace BDSM
         }
 
         private void Error(int number, string mess) { ErrorMessages.Add("Error (line " + (number+1).ToString() + "): " + mess); Success = false; }
-        private void Warn(int number, string mess) { ErrorMessages.Add("Warning (line " + (number+1).ToString() + "): " + mess); }
-        private void Info(string mess) { ErrorMessages.Add(mess); }
+        private void Warn(int number, string mess) { WarningMessages.Add("Warning (line " + (number+1).ToString() + "): " + mess); }
+        private void Info(string mess) { Messages.Add(mess); }
     }
 }
 

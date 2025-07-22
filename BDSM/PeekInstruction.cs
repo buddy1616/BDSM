@@ -41,7 +41,7 @@
             }
 
             result.Success = false;
-            result.Message = "Invalid arguements for PEEK instruction.";
+            result.Message = "Invalid arguments for PEEK instruction.";
             return;
         }
     }

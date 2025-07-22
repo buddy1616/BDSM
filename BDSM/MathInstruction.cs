@@ -82,7 +82,7 @@
             }
 
             result.Success = false;
-            result.Message = "Invalid arguements for MATH instruction.";
+            result.Message = "Invalid arguments for MATH instruction.";
             return;
         }
     }

@@ -22,7 +22,7 @@ namespace BDSM
                 if (!arguments[0].Instruction.CodeFile.Variables.ContainsKey(arguments[0].ArgumentString))
                 {
                     result.Success = false;
-                    result.Message = "Variable: " + arguments[1].ArgumentString + " is not defined.";
+                    result.Message = "Variable: " + arguments[0].ArgumentString + " is not defined.";
                     return;
                 }
                 arguments[0].Value = arguments[0].Instruction.CodeFile.Variables[arguments[0].ArgumentString].Address;
@@ -30,7 +30,7 @@ namespace BDSM
             }
 
             result.Success = false;
-            result.Message = "Invalid arguements for POP instruction.";
+            result.Message = "Invalid arguments for POP instruction.";
             return;
         }
     }

@@ -70,7 +70,7 @@
             }
 
             result.Success = false;
-            result.Message = "Invalid arguements for POKE instruction.";
+            result.Message = "Invalid arguments for POKE instruction.";
             return;
         }
     }
